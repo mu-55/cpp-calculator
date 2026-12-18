@@ -1,6 +1,4 @@
 # cpp-calculator
-Simple calculator written in C++ 
-# cpp-calculator
 
 Simple calculator written in C++.
 
